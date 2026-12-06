@@ -121,6 +121,6 @@ sensor height needed to derive one.
 
 Run these notebooks from the repository root or `notebooks/` with the
 `canwell_glacier` kernel. They read the lapse-adjusted forcing, station
-evaluation data, and simulation outputs from `python/models/run_snowpack/sites/lookeyrie`
+evaluation data, and simulation outputs from `/hdd/snow_hydrology/models/run_snowpack/sites/lookeyrie`
 in the default checkout layout. Set `LOOK_EYRIE_SNOWPACK_SITE` to the Look Eyrie
 site directory if your model checkout is elsewhere.
